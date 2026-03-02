@@ -1,0 +1,5 @@
+user_id,date,workout_plan,duration,calories_burned,completed
+2,2026-03-02,push ups,5,100,Yes
+2,2026-03-02,pull ups,5,100,Yes
+3,2026-03-02,push ups,5,1000,Yes
+3,2026-03-02,pull ups,10,1000,Yes

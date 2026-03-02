@@ -1,0 +1,4 @@
+user_id,name,email,password_hash
+1,Ujjwal Kumar,abc123@gmail.com,$2b$12$/hg4xHjPDKsY4NqZfaHdc.9WkEyNJFf54fz9zFwXu/mZudmd9hMUe
+2,ujjwal kumar,abcd@gmail.com,$2b$12$FCi.jaVGGJ.SGIkKERRDK.GhWRennODeuV9O79bLPlucT/PVW2hvi
+3,ujwal kumar,asd@gmail.com,$2b$12$2yWljVKDI0eSKf1q8MyNP.FEspSjQRkeKMMW3NeF4vr/gO9UEGNF.
